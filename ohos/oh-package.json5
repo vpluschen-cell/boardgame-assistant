@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.1.0",
+  "name": "boardgame_assistant",
+  "version": "1.0.0",
+  "description": "Boardgame Assistant Flutter OHOS module.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}

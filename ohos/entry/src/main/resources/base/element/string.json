@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "桌游助手主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "桌游助手应用入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "桌游助手"
+    }
+  ]
+}
